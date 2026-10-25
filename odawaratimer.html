@@ -149,39 +149,39 @@ async function unlockAudio() {
 }
 
 const eventMap = {
-  0003: { id: "MCcheck", label: "マイクチェック" },
 
-  // 山城近くへ遷都（15:00）
-  810: { id: "sento_0130", label: "山城近くへ遷都 1分30秒前" },
-  870: { id: "sento_0030", label: "山城近くへ遷都 30秒前" },
-  890: { id: "sento_0010", label: "山城近くへ遷都 10秒前" },
-  900: { id: "sento_start", label: "飛ぶよ！" },
+  // 山城近くへ遷都（13:00）
+  689: { id: "sento_0130", label: "山城近くへ遷都 1分30秒前" },
+  749: { id: "sento_0030", label: "山城近くへ遷都 30秒前" },
+  769: { id: "sento_0010", label: "山城近くへ遷都 10秒前" },
+  779: { id: "sento_start", label: "飛ぶよ！" },
       
   // 山城解放（20:00）
-  1110: { id: "yama_0130", label: "山城解放 1分30秒前" },
-  1170: { id: "yama_0030", label: "山城解放 30秒前" },
-  1190: { id: "yama_0010", label: "山城解放 10秒前" },
-  1200: { id: "yama_start", label: "山城が解放されました。" },
+  1109: { id: "yama_0130", label: "山城解放 1分30秒前" },
+  1169: { id: "yama_0030", label: "山城解放 30秒前" },
+  1189: { id: "yama_0010", label: "山城解放 10秒前" },
+  1199: { id: "yama_start", label: "山城が解放されました。" },
 
   // 抜け道（27:00）
-  1530: { id: "nuke_0130", label: "抜け道 1分30秒前" },
-  1590: { id: "nuke_0030", label: "抜け道 30秒前" },
-  1610: { id: "nuke_0010", label: "抜け道 10秒前" },
-  1620: { id: "nuke_start", label: "抜け道が解放されました。" },
+  1529: { id: "nuke_0130", label: "抜け道 1分30秒前" },
+  1589: { id: "nuke_0030", label: "抜け道 30秒前" },
+  1609: { id: "nuke_0010", label: "抜け道 10秒前" },
+  1619: { id: "nuke_start", label: "抜け道が解放されました。" },
 
   // 小田原城（35:00）
-  2010: { id: "odawara_0130", label: "小田原城解放 1分30秒前" },
-  2070: { id: "odawara_0030", label: "小田原城解放 30秒前" },
-  2090: { id: "odawara_0010", label: "小田原城解放 10秒前" },
-  2100: { id: "odawara_start", label: "小田原城が解放されました。" },
+  2009: { id: "odawara_0130", label: "小田原城解放 1分30秒前" },
+  2069: { id: "odawara_0030", label: "小田原城解放 30秒前" },
+  2089: { id: "odawara_0010", label: "小田原城解放 10秒前" },
+  2099: { id: "odawara_start", label: "小田原城が解放されました。" },
 
   // 中央の望楼（45:00）
-  2610: { id: "bourou_0130", label: "中央の望楼解放 1分30秒前" },
-  2670: { id: "bourou_0030", label: "中央の望楼解放 30秒前" },
-  2690: { id: "bourou_0010", label: "中央の望楼解放 10秒前" },
-  2700: { id: "bourou_start", label: "中央の望楼が解放されました。" }
+  2609: { id: "bourou_0130", label: "中央の望楼解放 1分30秒前" },
+  2669: { id: "bourou_0030", label: "中央の望楼解放 30秒前" },
+  2689: { id: "bourou_0010", label: "中央の望楼解放 10秒前" },
+  2699: { id: "bourou_start", label: "中央の望楼が解放されました。" }
 };
 async function warmupAll() {
+
 
   const audios = document.querySelectorAll("audio");
 
